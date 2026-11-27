@@ -40,3 +40,9 @@ This section supplements the maintainer-authored README above. The original text
 - Tracking feature completion across a software project
 - Comparing planned milestones with completed work
 - Reviewing progress across multiple repositories
+
+---
+
+## Repository navigation
+
+[Alphabetical file index](FILE_INDEX.md)
